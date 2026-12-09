@@ -1,8 +1,8 @@
 class Jem < Formula
   desc "Terminal text editor in the spirit of MicroEMACS"
   homepage "https://github.com/jdpalmer/jem"
-  url "https://github.com/jdpalmer/jem/archive/refs/tags/26.11.3.tar.gz"
-  sha256 "eaba666bbe345b098acea094fefe31ba3cf8db328c5f2becab43b23d19b0c6fb"
+  url "https://github.com/jdpalmer/jem/archive/refs/tags/26.12.0.tar.gz"
+  sha256 "93fe463aebc034a64d376d9dbb8ea9a282229fe949a0265c7aa227b8cb24aa27"
   license "MIT"
   head "https://github.com/jdpalmer/jem.git", branch: "main"
 
