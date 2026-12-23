@@ -1,8 +1,8 @@
 class Modfocus < Formula
   desc "Terminal task organizer with a spreadsheet-style workflow"
   homepage "https://github.com/jdpalmer/modfocus"
-  url "https://github.com/jdpalmer/modfocus/archive/refs/tags/26.12.0.tar.gz"
-  sha256 "7fda53763a2368521b7bcf0bfedcefb7764c18a0356c63ee102f4b09a5afa909"
+  url "https://github.com/jdpalmer/modfocus/archive/refs/tags/26.12.1.tar.gz"
+  sha256 "b5120754b864751e7911e7f3b3f0c8b336a386fe216f2fffdd17524d28c15df5"
   license "MIT"
   head "https://github.com/jdpalmer/modfocus.git", branch: "main"
 
