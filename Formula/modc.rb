@@ -1,8 +1,8 @@
 class Modc < Formula
   desc "Safe systems language that compiles via QBE"
   homepage "https://github.com/jdpalmer/modc"
-  url "https://github.com/jdpalmer/modc/archive/refs/tags/26.12.4.tar.gz"
-  sha256 "8290aff00894b19749d51cc3531adee980ac0f661aa2ec71285cb6d563fd6669"
+  url "https://github.com/jdpalmer/modc/archive/refs/tags/26.12.5.tar.gz"
+  sha256 "d220d25172ac172093ab38e0b6d2abaad9dd53cf638b169b20e0d1b36e8e1666"
   license "MIT"
   head "https://github.com/jdpalmer/modc.git", branch: "main"
 
